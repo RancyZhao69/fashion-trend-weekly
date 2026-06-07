@@ -1,0 +1,19 @@
+# HTML reports (regenerated weekly)
+*趋势报告*.html
+
+# Scraped data (regenerated each run)
+xhs_data.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+~$*.pptx
+~$*.xlsx
+*.pptx
+*趋势报告*.html
